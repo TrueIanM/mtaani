@@ -1,7 +1,8 @@
 <template>
   <div>
     <TopContainer :image="EventsImage" alt="Events" title="Events" />
-    <EventComp :image="JulEvent" info="Upcoming event" title="Usikue Mshy" />
+    <EventComp :image="DecEvent" info="Upcoming event" title="Share The Love" />
+    <EventComp :image="JulEvent" info="Succesful event" title="Usikue Mshy" />
     <EventComp
       :image="Event"
       info="Successful event"
@@ -14,4 +15,5 @@
 import EventsImage from "~/assets/events.jpg";
 import Event from "~/assets/event.jpg";
 import JulEvent from "~/assets/julevent.jpeg";
+import DecEvent from "~/assets/love.jpeg";
 </script>
